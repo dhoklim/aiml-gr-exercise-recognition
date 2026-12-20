@@ -62,7 +62,7 @@ python -u scripts/g6_demo.py --video a.mp4 b.mp4 --labels squat push-up --models
 - 운동 아닌 장면이 섞이면 GR이 베이스라인의 창 평균보다 높다 (+0.233 ± 0.055). 베이스라인의 가장 높은 창과는 차이가 보이지 않는다.
 - 가장 자주 헷갈린 쌍은 스쿼트 → 레그 레이즈 (`results/figures/confusion_matrix.png`).
 - 직접 촬영 3개(푸시업·스쿼트·레터럴 레이즈, 정면): GR은 레터럴 레이즈를 스쿼트로 틀렸다 (`results/own_videos3`, 결과 전 예상은 `PREDICTION.txt`). 영상은 올리지 않았다. 다시 돌리는 방법은 `scripts/run_my_test.sh` (경로는 각자 환경에 맞게 수정).
-- 숫자는 시드 3개 평균, ± 는 표준오차. 자세한 실험과 분석은 보고서 PDF에 있다.
+- 테스트 26개·외부 16개·직접 촬영 3개는 최종 모델의 시드 3개 평균, (다) 칸은 분할 5번 × 시드 3. ± 는 표준오차. 자세한 실험과 분석은 보고서 PDF에 있다.
 
 ## 5. 폴더
 
