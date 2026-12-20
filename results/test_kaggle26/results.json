@@ -1,0 +1,1916 @@
+{
+ "args": {
+  "data": "E:/grn_data/aiml_kaggle/ds6/dataset.npz",
+  "models": "E:/grn_data/aiml_kaggle/models6",
+  "out": "E:/grn_data/aiml_kaggle/eval_final6",
+  "scene": "both",
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "session_clips": 5,
+  "sessions": null,
+  "all_options": false,
+  "win_models": "E:/grn_data/aiml_kaggle/cnn_gr_final6",
+  "item_seed": 0,
+  "score": "all"
+ },
+ "classes": [
+  "push-up",
+  "squat",
+  "lateral raise",
+  "leg raises",
+  "hip thrust",
+  "russian twist"
+ ],
+ "scenes": {
+  "a": {
+   "n_items": 26,
+   "lines": {
+    "base_full": {
+     "acc_mean": 0.9487179487179488,
+     "acc_sd": 0.03626188621469472,
+     "per_seed": [
+      0.9230769230769231,
+      1.0,
+      0.9230769230769231
+     ]
+    },
+    "base_max": {
+     "acc_mean": 0.9487179487179488,
+     "acc_sd": 0.03626188621469472,
+     "per_seed": [
+      0.9230769230769231,
+      1.0,
+      0.9230769230769231
+     ]
+    },
+    "cnn1d_full": {
+     "acc_mean": 0.9358974358974358,
+     "acc_sd": 0.01813094310734736,
+     "per_seed": [
+      0.9615384615384616,
+      0.9230769230769231,
+      0.9230769230769231
+     ]
+    },
+    "cnn1d_max": {
+     "acc_mean": 0.9487179487179488,
+     "acc_sd": 0.01813094310734736,
+     "per_seed": [
+      0.9615384615384616,
+      0.9615384615384616,
+      0.9230769230769231
+     ]
+    },
+    "uniform4": {
+     "acc_mean": 0.9487179487179488,
+     "acc_sd": 0.01813094310734736,
+     "per_seed": [
+      0.9230769230769231,
+      0.9615384615384616,
+      0.9615384615384616
+     ]
+    },
+    "gr_free4": {
+     "acc_mean": 0.9615384615384616,
+     "acc_sd": 0.03140371465106637,
+     "per_seed": [
+      0.9230769230769231,
+      0.9615384615384616,
+      1.0
+     ]
+    },
+    "gr_fill4": {
+     "acc_mean": 0.9743589743589745,
+     "acc_sd": 0.01813094310734736,
+     "per_seed": [
+      0.9615384615384616,
+      0.9615384615384616,
+      1.0
+     ]
+    },
+    "single4": {
+     "acc_mean": 0.9615384615384616,
+     "acc_sd": 0.03140371465106637,
+     "per_seed": [
+      0.9230769230769231,
+      0.9615384615384616,
+      1.0
+     ]
+    },
+    "agr4": {
+     "acc_mean": 1.0,
+     "acc_sd": 0.0,
+     "per_seed": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "uni_c4": {
+     "acc_mean": 0.8974358974358975,
+     "acc_sd": 0.036261886214694776,
+     "per_seed": [
+      0.9230769230769231,
+      0.8461538461538461,
+      0.9230769230769231
+     ]
+    },
+    "gr_c4": {
+     "acc_mean": 0.923076923076923,
+     "acc_sd": 1.1102230246251565e-16,
+     "per_seed": [
+      0.9230769230769231,
+      0.9230769230769231,
+      0.9230769230769231
+     ]
+    }
+   },
+   "paired": {
+    "gr_c4 - base_full": {
+     "mean": -0.02564102564102564,
+     "sem": 0.017764623667373098,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - base_max": {
+     "mean": -0.02564102564102564,
+     "sem": 0.017764623667373098,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - cnn1d_full": {
+     "mean": -0.01282051282051282,
+     "sem": 0.01282051282051282,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - cnn1d_max": {
+     "mean": -0.02564102564102564,
+     "sem": 0.02564102564102564,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - gr_free4": {
+     "mean": -0.038461538461538464,
+     "sem": 0.028205128205128202,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - uni_c4": {
+     "mean": 0.025641025641025644,
+     "sem": 0.017764623667373105,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - uniform4": {
+     "mean": 0.012820512820512822,
+     "sem": 0.022499908685620826,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - uniform4": {
+     "mean": 0.025641025641025644,
+     "sem": 0.04865042554105199,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - base_full": {
+     "mean": 0.01282051282051282,
+     "sem": 0.01282051282051282,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - base_full": {
+     "mean": 0.025641025641025644,
+     "sem": 0.04499981737124166,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - base_max": {
+     "mean": 0.01282051282051282,
+     "sem": 0.01282051282051282,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - cnn1d_full": {
+     "mean": 0.02564102564102564,
+     "sem": 0.02564102564102564,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - cnn1d_max": {
+     "mean": 0.01282051282051282,
+     "sem": 0.029122606901539866,
+     "verdict": "no visible difference"
+    },
+    "cnn1d_full - base_full": {
+     "mean": -0.01282051282051282,
+     "sem": 0.01282051282051282,
+     "verdict": "no visible difference"
+    },
+    "single4 - gr_free4": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - gr_free4": {
+     "mean": 0.012820512820512818,
+     "sem": 0.03913932698070193,
+     "verdict": "no visible difference"
+    },
+    "agr4 - gr_free4": {
+     "mean": 0.038461538461538464,
+     "sem": 0.028205128205128206,
+     "verdict": "no visible difference"
+    }
+   },
+   "search_acc": {
+    "gr_free4": 0.9615384615384616,
+    "gr_fill4": 0.9871794871794872,
+    "single4": 0.9615384615384616
+   },
+   "inside": {
+    "uniform4": 4.0,
+    "gr_free4": 4.0,
+    "gr_fill4": 4.0,
+    "single4": 4.0,
+    "agr4": 4.0,
+    "uni_c4": 4.0,
+    "gr_c4": 4.0
+   },
+   "per_group": {
+    "push-up/push-up_13": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "push-up/push-up_19": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "push-up/push-up_2": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "push-up/push-up_26": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "push-up/push-up_30": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "push-up/push-up_35": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "push-up/push-up_42": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "push-up/push-up_51": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "squat/squat_10": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "squat/squat_27": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "squat/squat_3": {
+     "base_full": 0.3333333333333333,
+     "cnn1d_max": 0.0,
+     "uniform4": 1.0,
+     "gr_free4": 0.6666666666666666,
+     "n": 1
+    },
+    "squat/squat_5": {
+     "base_full": 0.3333333333333333,
+     "cnn1d_max": 0.6666666666666666,
+     "uniform4": 0.0,
+     "gr_free4": 0.3333333333333333,
+     "n": 1
+    },
+    "lateral raise/lateral_raise_13": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "lateral raise/lateral_raise_15": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "lateral raise/lateral_raise_18": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "lateral raise/lateral_raise_19": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "lateral raise/lateral_raise_26": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "lateral raise/lateral_raise_33": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "leg raises/leg_raises_15": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "leg raises/leg_raises_17": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 0.6666666666666666,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "leg raises/leg_raises_8": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "hip thrust/hip_thrust_10": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "hip thrust/hip_thrust_14": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "hip thrust/hip_thrust_7": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "russian twist/russian_twist_1": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "russian twist/russian_twist_13": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    }
+   },
+   "per_class_recall": {
+    "base_full": [
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "base_max": [
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "cnn1d_full": [
+     1.0,
+     0.5833333333333334,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "cnn1d_max": [
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uniform4": [
+     1.0,
+     0.75,
+     1.0,
+     0.8888888888888888,
+     1.0,
+     1.0
+    ],
+    "gr_free4": [
+     1.0,
+     0.75,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_fill4": [
+     1.0,
+     1.0,
+     0.8888888888888888,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "single4": [
+     1.0,
+     0.75,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "agr4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uni_c4": [
+     1.0,
+     0.5,
+     0.8888888888888888,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_c4": [
+     1.0,
+     0.5,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "items": [
+    {
+     "session": "push-up/push-up_13",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/push-up_19",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/push-up_2",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/push-up_26",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/push-up_30",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/push-up_35",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/push-up_42",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/push-up_51",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/squat_10",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/squat_27",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/squat_3",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/squat_5",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "lateral raise/lateral_raise_13",
+     "answer": 2,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "lateral raise/lateral_raise_15",
+     "answer": 2,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "lateral raise/lateral_raise_18",
+     "answer": 2,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "lateral raise/lateral_raise_19",
+     "answer": 2,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "lateral raise/lateral_raise_26",
+     "answer": 2,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "lateral raise/lateral_raise_33",
+     "answer": 2,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "leg raises/leg_raises_15",
+     "answer": 3,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "leg raises/leg_raises_17",
+     "answer": 3,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "leg raises/leg_raises_8",
+     "answer": 3,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "hip thrust/hip_thrust_10",
+     "answer": 4,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "hip thrust/hip_thrust_14",
+     "answer": 4,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "hip thrust/hip_thrust_7",
+     "answer": 4,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "russian twist/russian_twist_1",
+     "answer": 5,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "russian twist/russian_twist_13",
+     "answer": 5,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    }
+   ],
+   "items_skipped": 0,
+   "correct_per_item": {
+    "base_full": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "base_max": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "cnn1d_full": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "cnn1d_max": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uniform4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_free4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_fill4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "single4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "agr4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uni_c4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_c4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "b": {
+   "n_items": 18,
+   "lines": {
+    "base_full": {
+     "acc_mean": 0.8333333333333334,
+     "acc_sd": 0.0785674201318386,
+     "per_seed": [
+      0.7777777777777778,
+      0.9444444444444444,
+      0.7777777777777778
+     ]
+    },
+    "base_max": {
+     "acc_mean": 0.9259259259259259,
+     "acc_sd": 0.05237828008789243,
+     "per_seed": [
+      0.8888888888888888,
+      1.0,
+      0.8888888888888888
+     ]
+    },
+    "cnn1d_full": {
+     "acc_mean": 0.7962962962962963,
+     "acc_sd": 0.026189140043946214,
+     "per_seed": [
+      0.8333333333333334,
+      0.7777777777777778,
+      0.7777777777777778
+     ]
+    },
+    "cnn1d_max": {
+     "acc_mean": 0.9259259259259259,
+     "acc_sd": 0.026189140043946214,
+     "per_seed": [
+      0.9444444444444444,
+      0.9444444444444444,
+      0.8888888888888888
+     ]
+    },
+    "uniform4": {
+     "acc_mean": 0.4444444444444444,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.4444444444444444,
+      0.4444444444444444,
+      0.4444444444444444
+     ]
+    },
+    "gr_free4": {
+     "acc_mean": 0.9259259259259259,
+     "acc_sd": 0.026189140043946214,
+     "per_seed": [
+      0.8888888888888888,
+      0.9444444444444444,
+      0.9444444444444444
+     ]
+    },
+    "gr_fill4": {
+     "acc_mean": 0.8703703703703703,
+     "acc_sd": 0.05237828008789238,
+     "per_seed": [
+      0.8333333333333334,
+      0.9444444444444444,
+      0.8333333333333334
+     ]
+    },
+    "single4": {
+     "acc_mean": 0.9629629629629629,
+     "acc_sd": 0.026189140043946214,
+     "per_seed": [
+      0.9444444444444444,
+      0.9444444444444444,
+      1.0
+     ]
+    },
+    "agr4": {
+     "acc_mean": 1.0,
+     "acc_sd": 0.0,
+     "per_seed": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "evid4": {
+     "acc_mean": 0.9814814814814815,
+     "acc_sd": 0.026189140043946214,
+     "per_seed": [
+      0.9444444444444444,
+      1.0,
+      1.0
+     ]
+    },
+    "uni_c4": {
+     "acc_mean": 0.5925925925925927,
+     "acc_sd": 0.026189140043946214,
+     "per_seed": [
+      0.6111111111111112,
+      0.5555555555555556,
+      0.6111111111111112
+     ]
+    },
+    "gr_c4": {
+     "acc_mean": 0.9074074074074074,
+     "acc_sd": 0.026189140043946214,
+     "per_seed": [
+      0.8888888888888888,
+      0.9444444444444444,
+      0.8888888888888888
+     ]
+    }
+   },
+   "paired": {
+    "gr_c4 - base_full": {
+     "mean": 0.07407407407407408,
+     "sem": 0.06899820314646239,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - base_max": {
+     "mean": -0.018518518518518517,
+     "sem": 0.018518518518518517,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - cnn1d_full": {
+     "mean": 0.1111111111111111,
+     "sem": 0.0762215933966706,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - cnn1d_max": {
+     "mean": -0.018518518518518517,
+     "sem": 0.018518518518518517,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - gr_free4": {
+     "mean": -0.018518518518518514,
+     "sem": 0.042371787230450375,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - uni_c4": {
+     "mean": 0.3148148148148148,
+     "sem": 0.09891283481178115,
+     "verdict": "better"
+    },
+    "gr_free4 - uniform4": {
+     "mean": 0.48148148148148145,
+     "sem": 0.1118349696532514,
+     "verdict": "better"
+    },
+    "gr_fill4 - uniform4": {
+     "mean": 0.42592592592592593,
+     "sem": 0.11371317723977009,
+     "verdict": "better"
+    },
+    "gr_free4 - base_full": {
+     "mean": 0.0925925925925926,
+     "sem": 0.07030153725604599,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - base_full": {
+     "mean": 0.037037037037037035,
+     "sem": 0.09291881530342538,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - base_max": {
+     "mean": -3.0839528461809902e-18,
+     "sem": 0.02694840278181478,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - cnn1d_full": {
+     "mean": 0.12962962962962962,
+     "sem": 0.08580808537389098,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - cnn1d_max": {
+     "mean": -3.0839528461809902e-18,
+     "sem": 0.04667600280093367,
+     "verdict": "no visible difference"
+    },
+    "cnn1d_full - base_full": {
+     "mean": -0.037037037037037035,
+     "sem": 0.0254071977988902,
+     "verdict": "no visible difference"
+    },
+    "single4 - gr_free4": {
+     "mean": 0.03703703703703704,
+     "sem": 0.025407197798890203,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - gr_free4": {
+     "mean": -0.05555555555555555,
+     "sem": 0.04042260417272217,
+     "verdict": "no visible difference"
+    },
+    "agr4 - gr_free4": {
+     "mean": 0.07407407407407408,
+     "sem": 0.04307999985465184,
+     "verdict": "no visible difference"
+    }
+   },
+   "search_acc": {
+    "gr_free4": 0.8888888888888888,
+    "gr_fill4": 0.8888888888888888,
+    "single4": 0.9444444444444444
+   },
+   "inside": {
+    "uniform4": 1.3333333333333333,
+    "gr_free4": 3.5925925925925926,
+    "gr_fill4": 3.462962962962963,
+    "single4": 3.7962962962962963,
+    "agr4": 3.814814814814815,
+    "evid4": 4.0,
+    "uni_c4": 1.3333333333333333,
+    "gr_c4": 3.9814814814814814
+   },
+   "per_group": {},
+   "per_class_recall": {
+    "base_full": [
+     1.0,
+     0.6666666666666666,
+     0.75,
+     1.0,
+     0.7777777777777778,
+     1.0
+    ],
+    "base_max": [
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "cnn1d_full": [
+     1.0,
+     0.5833333333333334,
+     0.75,
+     1.0,
+     0.6666666666666666,
+     1.0
+    ],
+    "cnn1d_max": [
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uniform4": [
+     0.5,
+     0.3333333333333333,
+     0.5,
+     0.6666666666666666,
+     0.2222222222222222,
+     0.5
+    ],
+    "gr_free4": [
+     1.0,
+     0.75,
+     0.9166666666666666,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_fill4": [
+     0.8333333333333334,
+     0.75,
+     0.8333333333333334,
+     1.0,
+     0.8888888888888888,
+     1.0
+    ],
+    "single4": [
+     1.0,
+     0.8333333333333334,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "agr4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "evid4": [
+     1.0,
+     1.0,
+     1.0,
+     0.8888888888888888,
+     1.0,
+     1.0
+    ],
+    "uni_c4": [
+     1.0,
+     0.25,
+     0.3333333333333333,
+     1.0,
+     0.4444444444444444,
+     1.0
+    ],
+    "gr_c4": [
+     1.0,
+     0.5833333333333334,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "items": [
+    {
+     "session": "leg raises/leg_raises_15+lateral raise/lateral_raise_15+push-up/push-up_51",
+     "answer": 3,
+     "options": [
+      1,
+      3,
+      5,
+      4
+     ],
+     "seg": 0
+    },
+    {
+     "session": "leg raises/leg_raises_15+lateral raise/lateral_raise_15+push-up/push-up_51",
+     "answer": 2,
+     "options": [
+      4,
+      1,
+      2,
+      5
+     ],
+     "seg": 1
+    },
+    {
+     "session": "leg raises/leg_raises_15+lateral raise/lateral_raise_15+push-up/push-up_51",
+     "answer": 0,
+     "options": [
+      5,
+      4,
+      0,
+      1
+     ],
+     "seg": 2
+    },
+    {
+     "session": "squat/squat_5+lateral raise/lateral_raise_33+russian twist/russian_twist_1",
+     "answer": 1,
+     "options": [
+      3,
+      0,
+      4,
+      1
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/squat_5+lateral raise/lateral_raise_33+russian twist/russian_twist_1",
+     "answer": 2,
+     "options": [
+      3,
+      2,
+      0,
+      4
+     ],
+     "seg": 1
+    },
+    {
+     "session": "squat/squat_5+lateral raise/lateral_raise_33+russian twist/russian_twist_1",
+     "answer": 5,
+     "options": [
+      0,
+      5,
+      3,
+      4
+     ],
+     "seg": 2
+    },
+    {
+     "session": "hip thrust/hip_thrust_10+lateral raise/lateral_raise_26+squat/squat_10",
+     "answer": 4,
+     "options": [
+      3,
+      0,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "hip thrust/hip_thrust_10+lateral raise/lateral_raise_26+squat/squat_10",
+     "answer": 2,
+     "options": [
+      0,
+      5,
+      3,
+      2
+     ],
+     "seg": 1
+    },
+    {
+     "session": "hip thrust/hip_thrust_10+lateral raise/lateral_raise_26+squat/squat_10",
+     "answer": 1,
+     "options": [
+      0,
+      5,
+      1,
+      3
+     ],
+     "seg": 2
+    },
+    {
+     "session": "push-up/push-up_19+hip thrust/hip_thrust_7+leg raises/leg_raises_17",
+     "answer": 0,
+     "options": [
+      2,
+      0,
+      5,
+      1
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/push-up_19+hip thrust/hip_thrust_7+leg raises/leg_raises_17",
+     "answer": 4,
+     "options": [
+      2,
+      1,
+      4,
+      5
+     ],
+     "seg": 1
+    },
+    {
+     "session": "push-up/push-up_19+hip thrust/hip_thrust_7+leg raises/leg_raises_17",
+     "answer": 3,
+     "options": [
+      2,
+      3,
+      1,
+      5
+     ],
+     "seg": 2
+    },
+    {
+     "session": "lateral raise/lateral_raise_19+hip thrust/hip_thrust_14+squat/squat_3",
+     "answer": 2,
+     "options": [
+      0,
+      5,
+      2,
+      3
+     ],
+     "seg": 0
+    },
+    {
+     "session": "lateral raise/lateral_raise_19+hip thrust/hip_thrust_14+squat/squat_3",
+     "answer": 4,
+     "options": [
+      0,
+      5,
+      4,
+      3
+     ],
+     "seg": 1
+    },
+    {
+     "session": "lateral raise/lateral_raise_19+hip thrust/hip_thrust_14+squat/squat_3",
+     "answer": 1,
+     "options": [
+      5,
+      1,
+      0,
+      3
+     ],
+     "seg": 2
+    },
+    {
+     "session": "russian twist/russian_twist_13+squat/squat_27+leg raises/leg_raises_8",
+     "answer": 5,
+     "options": [
+      2,
+      0,
+      5,
+      4
+     ],
+     "seg": 0
+    },
+    {
+     "session": "russian twist/russian_twist_13+squat/squat_27+leg raises/leg_raises_8",
+     "answer": 1,
+     "options": [
+      2,
+      0,
+      1,
+      4
+     ],
+     "seg": 1
+    },
+    {
+     "session": "russian twist/russian_twist_13+squat/squat_27+leg raises/leg_raises_8",
+     "answer": 3,
+     "options": [
+      3,
+      0,
+      2,
+      4
+     ],
+     "seg": 2
+    }
+   ],
+   "items_skipped": 0,
+   "correct_per_item": {
+    "base_full": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.3333333333333333,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "base_max": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "cnn1d_full": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "cnn1d_max": [
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uniform4": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.6666666666666666,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_free4": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_fill4": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     0.3333333333333333,
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0
+    ],
+    "single4": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "agr4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "evid4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uni_c4": [
+     1.0,
+     0.6666666666666666,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     0.6666666666666666,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_c4": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ }
+}

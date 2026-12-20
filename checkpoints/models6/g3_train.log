@@ -1,0 +1,122 @@
+[START] g3 train baseline cnn1d free fill judge seeds [0, 1, 2] -> E:/grn_data/aiml_kaggle/models6
+[SETUP] classes 6  train 122  val 26 videos  fps 30.0  device cuda
+[SETUP] feat norm (mine)  baseline raw  gpu0 2689MiB 0%
+[STEP ] s0/baseline: 2070 train / 316 val samples, batch 16, 30 epochs
+[PROG ] s0/baseline      ep   5/30 loss 0.054 tr 0.980 val 0.975 best 0.981 eta 0h00m04s | gpu0 2968MiB 10%
+[PROG ] s0/baseline      ep  10/30 loss 0.029 tr 0.991 val 0.956 best 0.981 eta 0h00m03s | gpu0 2968MiB 15%
+[PROG ] s0/baseline      ep  15/30 loss 0.006 tr 0.999 val 0.968 best 0.981 eta 0h00m02s | gpu0 2968MiB 16%
+[PROG ] s0/baseline      ep  20/30 loss 0.000 tr 1.000 val 0.975 best 0.981 eta 0h00m01s | gpu0 2968MiB 14%
+[PROG ] s0/baseline      ep  25/30 loss 0.040 tr 0.991 val 0.975 best 0.981 eta 0h00m00s | gpu0 2968MiB 16%
+[PROG ] s0/baseline      ep  30/30 loss 0.004 tr 0.999 val 0.965 best 0.984 eta 0h00m00s | gpu0 2968MiB 14%
+[PROBE] cnn1d  batch    64 :      11085 samples/s
+[SETUP] cnn1d: batch 64 chosen by probe (cap 64); batch changes results
+[STEP ] s0/cnn1d: 2070 train / 316 val samples, batch 64, 30 epochs
+[PROG ] s0/cnn1d         ep   5/30 loss 0.089 tr 0.978 val 0.953 best 0.956 eta 0h00m01s | gpu0 2980MiB 15%
+[PROG ] s0/cnn1d         ep  10/30 loss 0.041 tr 0.990 val 0.978 best 0.978 eta 0h00m01s | gpu0 2980MiB 15%
+[PROG ] s0/cnn1d         ep  15/30 loss 0.034 tr 0.988 val 0.946 best 0.978 eta 0h00m00s | gpu0 2980MiB 24%
+[PROG ] s0/cnn1d         ep  20/30 loss 0.013 tr 0.997 val 0.956 best 0.978 eta 0h00m00s | gpu0 2980MiB 24%
+[PROG ] s0/cnn1d         ep  25/30 loss 0.010 tr 0.998 val 0.940 best 0.978 eta 0h00m00s | gpu0 2980MiB 11%
+[PROG ] s0/cnn1d         ep  30/30 loss 0.012 tr 0.997 val 0.978 best 0.978 eta 0h00m00s | gpu0 2980MiB 23%
+[PROBE] free   batch    64 :      33381 samples/s
+[SETUP] free: batch 64 chosen by probe (cap 64); batch changes results
+[STEP ] s0/free: 1952 train / 104 val samples, batch 64, 30 epochs
+[PROG ] s0/free          ep   5/30 loss 0.112 tr 0.969 val 0.933 best 0.952 eta 0h00m01s | gpu0 2980MiB 23%
+[PROG ] s0/free          ep  10/30 loss 0.039 tr 0.990 val 0.933 best 0.952 eta 0h00m01s | gpu0 2980MiB 7%
+[PROG ] s0/free          ep  15/30 loss 0.063 tr 0.979 val 0.904 best 0.952 eta 0h00m00s | gpu0 2980MiB 7%
+[PROG ] s0/free          ep  20/30 loss 0.018 tr 0.994 val 0.952 best 0.952 eta 0h00m00s | gpu0 2980MiB 11%
+[PROG ] s0/free          ep  25/30 loss 0.004 tr 0.999 val 0.923 best 0.952 eta 0h00m00s | gpu0 2980MiB 15%
+[PROG ] s0/free          ep  30/30 loss 0.006 tr 0.999 val 0.904 best 0.952 eta 0h00m00s | gpu0 2980MiB 15%
+[PROBE] fill   batch    64 :      35873 samples/s
+[SETUP] fill: batch 64 chosen by probe (cap 64); batch changes results
+[STEP ] s0/fill: 1952 train / 104 val samples, batch 64, 30 epochs
+[PROG ] s0/fill          ep   5/30 loss 0.103 tr 0.961 val 0.913 best 0.933 eta 0h00m01s | gpu0 2980MiB 9%
+[PROG ] s0/fill          ep  10/30 loss 0.030 tr 0.991 val 0.933 best 0.942 eta 0h00m01s | gpu0 2980MiB 9%
+[PROG ] s0/fill          ep  15/30 loss 0.010 tr 0.999 val 0.933 best 0.942 eta 0h00m00s | gpu0 2980MiB 10%
+[PROG ] s0/fill          ep  20/30 loss 0.007 tr 0.999 val 0.952 best 0.952 eta 0h00m00s | gpu0 2980MiB 10%
+[PROG ] s0/fill          ep  25/30 loss 0.006 tr 0.999 val 0.942 best 0.952 eta 0h00m00s | gpu0 2980MiB 15%
+[PROG ] s0/fill          ep  30/30 loss 0.005 tr 0.999 val 0.933 best 0.952 eta 0h00m00s | gpu0 2980MiB 15%
+[PROBE] judge  batch    64 :      63996 samples/s
+[SETUP] judge: batch 64 chosen by probe (cap 64); batch changes results
+[STEP ] s0/judge: 1952 train / 104 val samples, batch 64, 30 epochs
+[PROG ] s0/judge         ep   5/30 loss 0.037 tr 0.990 val 0.962 best 0.962 eta 0h00m00s | gpu0 2980MiB 15%
+[PROG ] s0/judge         ep  10/30 loss 0.003 tr 1.000 val 0.942 best 0.981 eta 0h00m00s | gpu0 2980MiB 15%
+[PROG ] s0/judge         ep  15/30 loss 0.001 tr 1.000 val 0.933 best 0.981 eta 0h00m00s | gpu0 2980MiB 16%
+[PROG ] s0/judge         ep  20/30 loss 0.000 tr 1.000 val 0.952 best 0.981 eta 0h00m00s | gpu0 2980MiB 16%
+[PROG ] s0/judge         ep  25/30 loss 0.000 tr 1.000 val 0.933 best 0.981 eta 0h00m00s | gpu0 2980MiB 16%
+[PROG ] s0/judge         ep  30/30 loss 0.000 tr 1.000 val 0.952 best 0.981 eta 0h00m00s | gpu0 2980MiB 11%
+[STEP ] s1/baseline: 2070 train / 316 val samples, batch 16, 30 epochs
+[PROG ] s1/baseline      ep   5/30 loss 0.064 tr 0.977 val 0.962 best 0.968 eta 0h00m03s | gpu0 2980MiB 13%
+[PROG ] s1/baseline      ep  10/30 loss 0.040 tr 0.985 val 0.965 best 0.968 eta 0h00m02s | gpu0 2980MiB 14%
+[PROG ] s1/baseline      ep  15/30 loss 0.003 tr 0.999 val 0.968 best 0.975 eta 0h00m02s | gpu0 2980MiB 14%
+[PROG ] s1/baseline      ep  20/30 loss 0.024 tr 0.994 val 0.953 best 0.981 eta 0h00m01s | gpu0 2980MiB 10%
+[PROG ] s1/baseline      ep  25/30 loss 0.000 tr 1.000 val 0.972 best 0.981 eta 0h00m00s | gpu0 2980MiB 17%
+[PROG ] s1/baseline      ep  30/30 loss 0.000 tr 1.000 val 0.975 best 0.981 eta 0h00m00s | gpu0 2980MiB 15%
+[STEP ] s1/cnn1d: 2070 train / 316 val samples, batch 64, 30 epochs
+[PROG ] s1/cnn1d         ep   5/30 loss 0.090 tr 0.981 val 0.959 best 0.959 eta 0h00m01s | gpu0 2980MiB 21%
+[PROG ] s1/cnn1d         ep  10/30 loss 0.054 tr 0.982 val 0.943 best 0.962 eta 0h00m01s | gpu0 2980MiB 21%
+[PROG ] s1/cnn1d         ep  15/30 loss 0.022 tr 0.994 val 0.949 best 0.968 eta 0h00m00s | gpu0 2980MiB 21%
+[PROG ] s1/cnn1d         ep  20/30 loss 0.020 tr 0.994 val 0.937 best 0.975 eta 0h00m00s | gpu0 2980MiB 20%
+[PROG ] s1/cnn1d         ep  25/30 loss 0.019 tr 0.992 val 0.940 best 0.975 eta 0h00m00s | gpu0 2980MiB 19%
+[PROG ] s1/cnn1d         ep  30/30 loss 0.015 tr 0.996 val 0.943 best 0.975 eta 0h00m00s | gpu0 2980MiB 19%
+[STEP ] s1/free: 1952 train / 104 val samples, batch 64, 30 epochs
+[PROG ] s1/free          ep   5/30 loss 0.115 tr 0.964 val 0.865 best 0.942 eta 0h00m01s | gpu0 2956MiB 17%
+[PROG ] s1/free          ep  10/30 loss 0.057 tr 0.982 val 0.894 best 0.942 eta 0h00m00s | gpu0 2956MiB 17%
+[PROG ] s1/free          ep  15/30 loss 0.015 tr 0.995 val 0.933 best 0.942 eta 0h00m00s | gpu0 2956MiB 17%
+[PROG ] s1/free          ep  20/30 loss 0.008 tr 0.998 val 0.933 best 0.942 eta 0h00m00s | gpu0 2956MiB 17%
+[PROG ] s1/free          ep  25/30 loss 0.008 tr 0.997 val 0.923 best 0.942 eta 0h00m00s | gpu0 2956MiB 13%
+[PROG ] s1/free          ep  30/30 loss 0.010 tr 0.996 val 0.923 best 0.942 eta 0h00m00s | gpu0 2956MiB 13%
+[STEP ] s1/fill: 1952 train / 104 val samples, batch 64, 30 epochs
+[PROG ] s1/fill          ep   5/30 loss 0.091 tr 0.978 val 0.894 best 0.933 eta 0h00m00s | gpu0 2956MiB 5%
+[PROG ] s1/fill          ep  10/30 loss 0.029 tr 0.991 val 0.923 best 0.952 eta 0h00m00s | gpu0 2956MiB 5%
+[PROG ] s1/fill          ep  15/30 loss 0.022 tr 0.993 val 0.952 best 0.952 eta 0h00m00s | gpu0 2956MiB 7%
+[PROG ] s1/fill          ep  20/30 loss 0.005 tr 0.999 val 0.942 best 0.952 eta 0h00m00s | gpu0 2956MiB 7%
+[PROG ] s1/fill          ep  25/30 loss 0.004 tr 0.999 val 0.913 best 0.952 eta 0h00m00s | gpu0 2956MiB 15%
+[PROG ] s1/fill          ep  30/30 loss 0.010 tr 0.998 val 0.933 best 0.952 eta 0h00m00s | gpu0 2956MiB 15%
+[STEP ] s1/judge: 1952 train / 104 val samples, batch 64, 30 epochs
+[PROG ] s1/judge         ep   5/30 loss 0.023 tr 0.993 val 0.942 best 0.962 eta 0h00m00s | gpu0 2956MiB 16%
+[PROG ] s1/judge         ep  10/30 loss 0.008 tr 0.997 val 0.971 best 0.981 eta 0h00m00s | gpu0 2956MiB 16%
+[PROG ] s1/judge         ep  15/30 loss 0.001 tr 1.000 val 0.971 best 0.981 eta 0h00m00s | gpu0 2956MiB 16%
+[PROG ] s1/judge         ep  20/30 loss 0.012 tr 0.995 val 0.962 best 0.981 eta 0h00m00s | gpu0 2956MiB 16%
+[PROG ] s1/judge         ep  25/30 loss 0.000 tr 1.000 val 0.962 best 0.981 eta 0h00m00s | gpu0 2956MiB 16%
+[PROG ] s1/judge         ep  30/30 loss 0.000 tr 1.000 val 0.971 best 0.981 eta 0h00m00s | gpu0 2956MiB 10%
+[STEP ] s2/baseline: 2070 train / 316 val samples, batch 16, 30 epochs
+[PROG ] s2/baseline      ep   5/30 loss 0.046 tr 0.986 val 0.965 best 0.978 eta 0h00m03s | gpu0 2956MiB 15%
+[PROG ] s2/baseline      ep  10/30 loss 0.026 tr 0.992 val 0.962 best 0.984 eta 0h00m02s | gpu0 2956MiB 15%
+[PROG ] s2/baseline      ep  15/30 loss 0.007 tr 0.998 val 0.978 best 0.984 eta 0h00m02s | gpu0 2956MiB 14%
+[PROG ] s2/baseline      ep  20/30 loss 0.013 tr 0.996 val 0.965 best 0.984 eta 0h00m01s | gpu0 2956MiB 15%
+[PROG ] s2/baseline      ep  25/30 loss 0.000 tr 1.000 val 0.968 best 0.984 eta 0h00m00s | gpu0 2956MiB 14%
+[PROG ] s2/baseline      ep  30/30 loss 0.000 tr 1.000 val 0.972 best 0.984 eta 0h00m00s | gpu0 2956MiB 15%
+[STEP ] s2/cnn1d: 2070 train / 316 val samples, batch 64, 30 epochs
+[PROG ] s2/cnn1d         ep   5/30 loss 0.078 tr 0.982 val 0.972 best 0.972 eta 0h00m01s | gpu0 2956MiB 24%
+[PROG ] s2/cnn1d         ep  10/30 loss 0.040 tr 0.987 val 0.968 best 0.972 eta 0h00m01s | gpu0 2956MiB 24%
+[PROG ] s2/cnn1d         ep  15/30 loss 0.029 tr 0.993 val 0.962 best 0.972 eta 0h00m00s | gpu0 2956MiB 10%
+[PROG ] s2/cnn1d         ep  20/30 loss 0.015 tr 0.997 val 0.959 best 0.972 eta 0h00m00s | gpu0 2956MiB 24%
+[PROG ] s2/cnn1d         ep  25/30 loss 0.012 tr 0.998 val 0.940 best 0.972 eta 0h00m00s | gpu0 2956MiB 24%
+[PROG ] s2/cnn1d         ep  30/30 loss 0.015 tr 0.997 val 0.946 best 0.972 eta 0h00m00s | gpu0 2956MiB 24%
+[STEP ] s2/free: 1952 train / 104 val samples, batch 64, 30 epochs
+[PROG ] s2/free          ep   5/30 loss 0.109 tr 0.969 val 0.933 best 0.933 eta 0h00m01s | gpu0 2956MiB 24%
+[PROG ] s2/free          ep  10/30 loss 0.042 tr 0.989 val 0.923 best 0.933 eta 0h00m00s | gpu0 2956MiB 12%
+[PROG ] s2/free          ep  15/30 loss 0.020 tr 0.996 val 0.913 best 0.933 eta 0h00m00s | gpu0 2956MiB 13%
+[PROG ] s2/free          ep  20/30 loss 0.015 tr 0.996 val 0.913 best 0.933 eta 0h00m00s | gpu0 2956MiB 13%
+[PROG ] s2/free          ep  25/30 loss 0.004 tr 0.999 val 0.904 best 0.933 eta 0h00m00s | gpu0 2956MiB 13%
+[PROG ] s2/free          ep  30/30 loss 0.011 tr 0.998 val 0.923 best 0.933 eta 0h00m00s | gpu0 2956MiB 13%
+[STEP ] s2/fill: 1952 train / 104 val samples, batch 64, 30 epochs
+[PROG ] s2/fill          ep   5/30 loss 0.075 tr 0.977 val 0.913 best 0.913 eta 0h00m00s | gpu0 2956MiB 13%
+[PROG ] s2/fill          ep  10/30 loss 0.028 tr 0.991 val 0.894 best 0.913 eta 0h00m00s | gpu0 2956MiB 10%
+[PROG ] s2/fill          ep  15/30 loss 0.020 tr 0.994 val 0.904 best 0.913 eta 0h00m00s | gpu0 2956MiB 10%
+[PROG ] s2/fill          ep  20/30 loss 0.016 tr 0.995 val 0.894 best 0.923 eta 0h00m00s | gpu0 2956MiB 7%
+[PROG ] s2/fill          ep  25/30 loss 0.008 tr 0.998 val 0.904 best 0.933 eta 0h00m00s | gpu0 2956MiB 7%
+[PROG ] s2/fill          ep  30/30 loss 0.010 tr 0.997 val 0.913 best 0.933 eta 0h00m00s | gpu0 2956MiB 18%
+[STEP ] s2/judge: 1952 train / 104 val samples, batch 64, 30 epochs
+[PROG ] s2/judge         ep   5/30 loss 0.024 tr 0.996 val 0.952 best 0.952 eta 0h00m00s | gpu0 2956MiB 18%
+[PROG ] s2/judge         ep  10/30 loss 0.008 tr 0.997 val 0.942 best 0.971 eta 0h00m00s | gpu0 2956MiB 15%
+[PROG ] s2/judge         ep  15/30 loss 0.002 tr 0.999 val 0.962 best 0.971 eta 0h00m00s | gpu0 2956MiB 15%
+[PROG ] s2/judge         ep  20/30 loss 0.001 tr 1.000 val 0.952 best 0.971 eta 0h00m00s | gpu0 2956MiB 15%
+[PROG ] s2/judge         ep  25/30 loss 0.000 tr 1.000 val 0.952 best 0.971 eta 0h00m00s | gpu0 2956MiB 10%
+[PROG ] s2/judge         ep  30/30 loss 0.000 tr 1.000 val 0.952 best 0.971 eta 0h00m00s | gpu0 2956MiB 10%
+[PROG ] baseline val acc mean 0.983 sd 0.001 over 3 seeds
+[PROG ] cnn1d    val acc mean 0.975 sd 0.003 over 3 seeds
+[PROG ] free     val acc mean 0.942 sd 0.008 over 3 seeds
+[PROG ] fill     val acc mean 0.946 sd 0.009 over 3 seeds
+[PROG ] judge    val acc mean 0.978 sd 0.005 over 3 seeds
+[DONE ] 5 models x 3 seeds in 0h00m33s

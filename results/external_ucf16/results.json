@@ -1,0 +1,849 @@
+{
+ "args": {
+  "data": "E:/grn_data/aiml_kaggle/ext_ucf/ds/dataset.npz",
+  "models": "E:/grn_data/aiml_kaggle/models6",
+  "out": "E:/grn_data/aiml_kaggle/ext_ucf/eval",
+  "scene": "a",
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "session_clips": 5,
+  "sessions": null,
+  "all_options": false,
+  "win_models": "E:/grn_data/aiml_kaggle/cnn_gr_final6",
+  "item_seed": 0,
+  "score": "all"
+ },
+ "classes": [
+  "push-up",
+  "squat",
+  "lateral raise",
+  "leg raises",
+  "hip thrust",
+  "russian twist"
+ ],
+ "scenes": {
+  "a": {
+   "n_items": 16,
+   "lines": {
+    "base_full": {
+     "acc_mean": 0.8125,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.8125,
+      0.8125,
+      0.8125
+     ]
+    },
+    "base_max": {
+     "acc_mean": 0.7708333333333334,
+     "acc_sd": 0.02946278254943948,
+     "per_seed": [
+      0.8125,
+      0.75,
+      0.75
+     ]
+    },
+    "cnn1d_full": {
+     "acc_mean": 0.8125,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.8125,
+      0.8125,
+      0.8125
+     ]
+    },
+    "cnn1d_max": {
+     "acc_mean": 0.8125,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.8125,
+      0.8125,
+      0.8125
+     ]
+    },
+    "uniform4": {
+     "acc_mean": 0.8541666666666666,
+     "acc_sd": 0.02946278254943948,
+     "per_seed": [
+      0.875,
+      0.875,
+      0.8125
+     ]
+    },
+    "gr_free4": {
+     "acc_mean": 0.875,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.875,
+      0.875,
+      0.875
+     ]
+    },
+    "gr_fill4": {
+     "acc_mean": 0.8958333333333334,
+     "acc_sd": 0.02946278254943948,
+     "per_seed": [
+      0.875,
+      0.9375,
+      0.875
+     ]
+    },
+    "single4": {
+     "acc_mean": 0.875,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.875,
+      0.875,
+      0.875
+     ]
+    },
+    "agr4": {
+     "acc_mean": 0.9791666666666666,
+     "acc_sd": 0.02946278254943948,
+     "per_seed": [
+      1.0,
+      1.0,
+      0.9375
+     ]
+    },
+    "uni_c4": {
+     "acc_mean": 0.8333333333333334,
+     "acc_sd": 0.02946278254943948,
+     "per_seed": [
+      0.8125,
+      0.875,
+      0.8125
+     ]
+    },
+    "gr_c4": {
+     "acc_mean": 0.8333333333333334,
+     "acc_sd": 0.02946278254943948,
+     "per_seed": [
+      0.8125,
+      0.875,
+      0.8125
+     ]
+    }
+   },
+   "paired": {
+    "gr_c4 - base_full": {
+     "mean": 0.020833333333333332,
+     "sem": 0.08315954099957057,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - base_max": {
+     "mean": 0.0625,
+     "sem": 0.10192022116087406,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - cnn1d_full": {
+     "mean": 0.020833333333333332,
+     "sem": 0.020833333333333332,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - cnn1d_max": {
+     "mean": 0.020833333333333332,
+     "sem": 0.020833333333333332,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - gr_free4": {
+     "mean": -0.04166666666666667,
+     "sem": 0.04166666666666667,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - uni_c4": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - uniform4": {
+     "mean": 0.020833333333333336,
+     "sem": 0.020833333333333336,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - uniform4": {
+     "mean": 0.041666666666666664,
+     "sem": 0.041666666666666664,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - base_full": {
+     "mean": 0.0625,
+     "sem": 0.06951385420134555,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - base_full": {
+     "mean": 0.08333333333333333,
+     "sem": 0.06454972243679027,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - base_max": {
+     "mean": 0.10416666666666667,
+     "sem": 0.08984941105353261,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - cnn1d_full": {
+     "mean": 0.0625,
+     "sem": 0.0625,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - cnn1d_max": {
+     "mean": 0.0625,
+     "sem": 0.0625,
+     "verdict": "no visible difference"
+    },
+    "cnn1d_full - base_full": {
+     "mean": 3.469446951953614e-18,
+     "sem": 0.09622504486493763,
+     "verdict": "no visible difference"
+    },
+    "single4 - gr_free4": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - gr_free4": {
+     "mean": 0.02083333333333333,
+     "sem": 0.03687755013153265,
+     "verdict": "no visible difference"
+    },
+    "agr4 - gr_free4": {
+     "mean": 0.10416666666666666,
+     "sem": 0.07276770498572074,
+     "verdict": "no visible difference"
+    }
+   },
+   "search_acc": {
+    "gr_free4": 0.8541666666666666,
+    "gr_fill4": 0.8541666666666666,
+    "single4": 0.8541666666666666
+   },
+   "inside": {
+    "uniform4": 4.0,
+    "gr_free4": 4.0,
+    "gr_fill4": 4.0,
+    "single4": 4.0,
+    "agr4": 4.0,
+    "uni_c4": 4.0,
+    "gr_c4": 4.0
+   },
+   "per_group": {
+    "PushUps_g02": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "PushUps_g05": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "PushUps_g08": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "PushUps_g11": {
+     "base_full": 1.0,
+     "cnn1d_max": 0.0,
+     "uniform4": 0.6666666666666666,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "PushUps_g14": {
+     "base_full": 0.3333333333333333,
+     "cnn1d_max": 0.0,
+     "uniform4": 0.0,
+     "gr_free4": 0.0,
+     "n": 1
+    },
+    "PushUps_g17": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "PushUps_g20": {
+     "base_full": 0.0,
+     "cnn1d_max": 0.0,
+     "uniform4": 0.0,
+     "gr_free4": 0.0,
+     "n": 1
+    },
+    "PushUps_g23": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "BodyWeightSquats_g02": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "BodyWeightSquats_g06": {
+     "base_full": 0.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "BodyWeightSquats_g09": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "BodyWeightSquats_g11": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "BodyWeightSquats_g15": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "BodyWeightSquats_g18": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "BodyWeightSquats_g21": {
+     "base_full": 0.6666666666666666,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "BodyWeightSquats_g25": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    }
+   },
+   "per_class_recall": {
+    "base_full": [
+     0.7916666666666666,
+     0.8333333333333334,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "base_max": [
+     0.7916666666666666,
+     0.75,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cnn1d_full": [
+     0.625,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cnn1d_max": [
+     0.625,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "uniform4": [
+     0.7083333333333334,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "gr_free4": [
+     0.75,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "gr_fill4": [
+     0.8333333333333334,
+     0.9583333333333334,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "single4": [
+     0.75,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "agr4": [
+     0.9583333333333334,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "uni_c4": [
+     0.6666666666666666,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "gr_c4": [
+     0.6666666666666666,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "items": [
+    {
+     "session": "push-up/v_PushUps_g02_c02",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/v_PushUps_g05_c01",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/v_PushUps_g08_c01",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/v_PushUps_g11_c01",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/v_PushUps_g14_c01",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/v_PushUps_g17_c01",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/v_PushUps_g20_c01",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "push-up/v_PushUps_g23_c01",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/v_BodyWeightSquats_g02_c04",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/v_BodyWeightSquats_g06_c01",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/v_BodyWeightSquats_g09_c02",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/v_BodyWeightSquats_g11_c04",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/v_BodyWeightSquats_g15_c02",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/v_BodyWeightSquats_g18_c04",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/v_BodyWeightSquats_g21_c04",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/v_BodyWeightSquats_g25_c01",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    }
+   ],
+   "items_skipped": 0,
+   "correct_per_item": {
+    "base_full": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0
+    ],
+    "base_max": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    "cnn1d_full": [
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "cnn1d_max": [
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uniform4": [
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_free4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_fill4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     0.3333333333333333,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0
+    ],
+    "single4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "agr4": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.6666666666666666,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uni_c4": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "gr_c4": [
+     1.0,
+     1.0,
+     1.0,
+     0.3333333333333333,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ }
+}
