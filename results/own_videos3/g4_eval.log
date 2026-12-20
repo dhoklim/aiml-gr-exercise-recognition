@@ -1,0 +1,40 @@
+[START] g4 GR eval scene a seeds [0, 1, 2] score all -> my_test_out/eval
+[SETUP] scene a (test videos): 3 videos/sessions, 3 items, options 6, device cpu
+[PROG ] scene a seed 0      1/3  gr_free4 1.000  uniform4 1.000  eta 0h00m00s | gpu0 2183MiB 2%
+[PROG ] scene a seed 0      2/3  gr_free4 1.000  uniform4 1.000  eta 0h00m00s | gpu0 2183MiB 2%
+[PROG ] scene a seed 0      3/3  gr_free4 0.667  uniform4 0.667  eta 0h00m00s | gpu0 2183MiB 1%
+[PROG ] scene a seed 1      1/3  gr_free4 1.000  uniform4 1.000  eta 0h00m00s | gpu0 2183MiB 1%
+[PROG ] scene a seed 1      2/3  gr_free4 1.000  uniform4 1.000  eta 0h00m00s | gpu0 2183MiB 1%
+[PROG ] scene a seed 1      3/3  gr_free4 0.667  uniform4 0.667  eta 0h00m00s | gpu0 2183MiB 1%
+[PROG ] scene a seed 2      1/3  gr_free4 1.000  uniform4 1.000  eta 0h00m00s | gpu0 2183MiB 1%
+[PROG ] scene a seed 2      2/3  gr_free4 1.000  uniform4 1.000  eta 0h00m00s | gpu0 2183MiB 1%
+[PROG ] scene a seed 2      3/3  gr_free4 0.667  uniform4 0.667  eta 0h00m00s | gpu0 2183MiB 1%
+[PROG ] scene a base_full   acc 0.556 sd 0.157
+[PROG ] scene a base_max    acc 0.333 sd 0.000
+[PROG ] scene a cnn1d_full  acc 0.667 sd 0.000
+[PROG ] scene a cnn1d_max   acc 0.667 sd 0.000
+[PROG ] scene a uniform4    acc 0.667 sd 0.000
+[PROG ] scene a gr_free4    acc 0.667 sd 0.000
+[PROG ] scene a gr_fill4    acc 0.667 sd 0.000
+[PROG ] scene a single4     acc 0.556 sd 0.157
+[PROG ] scene a agr4        acc 1.000 sd 0.000
+[PROG ] scene a uni_c4      acc 0.556 sd 0.157
+[PROG ] scene a gr_c4       acc 0.667 sd 0.000
+[PROG ] scene a gr_c4 - base_full        +0.111 +- 0.111  no visible difference
+[PROG ] scene a gr_c4 - base_max         +0.333 +- 0.333  no visible difference
+[PROG ] scene a gr_c4 - cnn1d_full       +0.000 +- 0.000  no visible difference
+[PROG ] scene a gr_c4 - cnn1d_max        +0.000 +- 0.000  no visible difference
+[PROG ] scene a gr_c4 - gr_free4         +0.000 +- 0.000  no visible difference
+[PROG ] scene a gr_c4 - uni_c4           +0.111 +- 0.111  no visible difference
+[PROG ] scene a gr_free4 - uniform4      +0.000 +- 0.000  no visible difference
+[PROG ] scene a gr_fill4 - uniform4      +0.000 +- 0.000  no visible difference
+[PROG ] scene a gr_free4 - base_full     +0.111 +- 0.111  no visible difference
+[PROG ] scene a gr_fill4 - base_full     +0.111 +- 0.111  no visible difference
+[PROG ] scene a gr_free4 - base_max      +0.333 +- 0.333  no visible difference
+[PROG ] scene a gr_free4 - cnn1d_full    +0.000 +- 0.000  no visible difference
+[PROG ] scene a gr_free4 - cnn1d_max     +0.000 +- 0.000  no visible difference
+[PROG ] scene a cnn1d_full - base_full   +0.111 +- 0.111  no visible difference
+[PROG ] scene a single4 - gr_free4       -0.111 +- 0.111  no visible difference
+[PROG ] scene a gr_fill4 - gr_free4      +0.000 +- 0.000  no visible difference
+[PROG ] scene a agr4 - gr_free4          +0.333 +- 0.333  no visible difference
+[DONE ] scenes a in 0h00m01s -> my_test_out/eval

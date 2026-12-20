@@ -1,0 +1,6 @@
+Written 2026-12-20 ~20:20 KST before any own video was filmed or read.
+Own videos: one person (the student), home, phone, mostly side view, 5 classes (no hip thrust), about 1 video each.
+- Final GR accuracy 0.6-1.0 (5-6 videos: preliminary, one video = 0.17-0.2).
+- Most likely errors: push-up -> hip thrust (seen on UCF101), squat -> leg raises (seen on Kaggle test),
+  russian twist weakest class in scene (c); lateral raise with water bottles should still work.
+- No visible difference from the baseline MLP (far too few videos).

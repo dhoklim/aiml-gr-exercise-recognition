@@ -1,0 +1,446 @@
+{
+ "args": {
+  "data": "my_test_out/ds/dataset.npz",
+  "models": "C:/AICoding/aiml_final_project/submission/repo/checkpoints/models6",
+  "out": "my_test_out/eval",
+  "scene": "a",
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "session_clips": 5,
+  "sessions": null,
+  "all_options": false,
+  "win_models": "C:/AICoding/aiml_final_project/submission/repo/checkpoints/cnn_gr_final6",
+  "item_seed": 0,
+  "score": "all"
+ },
+ "classes": [
+  "push-up",
+  "squat",
+  "lateral raise",
+  "leg raises",
+  "hip thrust",
+  "russian twist"
+ ],
+ "scenes": {
+  "a": {
+   "n_items": 3,
+   "lines": {
+    "base_full": {
+     "acc_mean": 0.5555555555555555,
+     "acc_sd": 0.15713484026367722,
+     "per_seed": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.3333333333333333
+     ]
+    },
+    "base_max": {
+     "acc_mean": 0.3333333333333333,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ]
+    },
+    "cnn1d_full": {
+     "acc_mean": 0.6666666666666666,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "cnn1d_max": {
+     "acc_mean": 0.6666666666666666,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "uniform4": {
+     "acc_mean": 0.6666666666666666,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "gr_free4": {
+     "acc_mean": 0.6666666666666666,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "gr_fill4": {
+     "acc_mean": 0.6666666666666666,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "single4": {
+     "acc_mean": 0.5555555555555555,
+     "acc_sd": 0.15713484026367722,
+     "per_seed": [
+      0.3333333333333333,
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "agr4": {
+     "acc_mean": 1.0,
+     "acc_sd": 0.0,
+     "per_seed": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "uni_c4": {
+     "acc_mean": 0.5555555555555555,
+     "acc_sd": 0.15713484026367722,
+     "per_seed": [
+      0.3333333333333333,
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    },
+    "gr_c4": {
+     "acc_mean": 0.6666666666666666,
+     "acc_sd": 0.0,
+     "per_seed": [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666
+     ]
+    }
+   },
+   "paired": {
+    "gr_c4 - base_full": {
+     "mean": 0.11111111111111112,
+     "sem": 0.11111111111111113,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - base_max": {
+     "mean": 0.3333333333333333,
+     "sem": 0.33333333333333337,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - cnn1d_full": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - cnn1d_max": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - gr_free4": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "gr_c4 - uni_c4": {
+     "mean": 0.11111111111111112,
+     "sem": 0.11111111111111113,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - uniform4": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - uniform4": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - base_full": {
+     "mean": 0.11111111111111112,
+     "sem": 0.11111111111111113,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - base_full": {
+     "mean": 0.11111111111111112,
+     "sem": 0.11111111111111113,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - base_max": {
+     "mean": 0.3333333333333333,
+     "sem": 0.33333333333333337,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - cnn1d_full": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "gr_free4 - cnn1d_max": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "cnn1d_full - base_full": {
+     "mean": 0.11111111111111112,
+     "sem": 0.11111111111111113,
+     "verdict": "no visible difference"
+    },
+    "single4 - gr_free4": {
+     "mean": -0.11111111111111112,
+     "sem": 0.11111111111111113,
+     "verdict": "no visible difference"
+    },
+    "gr_fill4 - gr_free4": {
+     "mean": 0.0,
+     "sem": 0.0,
+     "verdict": "no visible difference"
+    },
+    "agr4 - gr_free4": {
+     "mean": 0.3333333333333333,
+     "sem": 0.33333333333333337,
+     "verdict": "no visible difference"
+    }
+   },
+   "search_acc": {
+    "gr_free4": 0.6666666666666666,
+    "gr_fill4": 0.6666666666666666,
+    "single4": 0.5555555555555556
+   },
+   "inside": {
+    "uniform4": 4.0,
+    "gr_free4": 4.0,
+    "gr_fill4": 4.0,
+    "single4": 4.0,
+    "agr4": 4.0,
+    "uni_c4": 4.0,
+    "gr_c4": 4.0
+   },
+   "per_group": {
+    "push-up/IMG_9643": {
+     "base_full": 1.0,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "squat/IMG_9644": {
+     "base_full": 0.6666666666666666,
+     "cnn1d_max": 1.0,
+     "uniform4": 1.0,
+     "gr_free4": 1.0,
+     "n": 1
+    },
+    "lateral raise/IMG_9645": {
+     "base_full": 0.0,
+     "cnn1d_max": 0.0,
+     "uniform4": 0.0,
+     "gr_free4": 0.0,
+     "n": 1
+    }
+   },
+   "per_class_recall": {
+    "base_full": [
+     1.0,
+     0.6666666666666666,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "base_max": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cnn1d_full": [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "cnn1d_max": [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "uniform4": [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "gr_free4": [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "gr_fill4": [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "single4": [
+     1.0,
+     0.6666666666666666,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "agr4": [
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "uni_c4": [
+     0.6666666666666666,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "gr_c4": [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "items": [
+    {
+     "session": "push-up/IMG_9643",
+     "answer": 0,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "squat/IMG_9644",
+     "answer": 1,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    },
+    {
+     "session": "lateral raise/IMG_9645",
+     "answer": 2,
+     "options": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "seg": 0
+    }
+   ],
+   "items_skipped": 0,
+   "correct_per_item": {
+    "base_full": [
+     1.0,
+     0.6666666666666666,
+     0.0
+    ],
+    "base_max": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "cnn1d_full": [
+     1.0,
+     1.0,
+     0.0
+    ],
+    "cnn1d_max": [
+     1.0,
+     1.0,
+     0.0
+    ],
+    "uniform4": [
+     1.0,
+     1.0,
+     0.0
+    ],
+    "gr_free4": [
+     1.0,
+     1.0,
+     0.0
+    ],
+    "gr_fill4": [
+     1.0,
+     1.0,
+     0.0
+    ],
+    "single4": [
+     1.0,
+     0.6666666666666666,
+     0.0
+    ],
+    "agr4": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "uni_c4": [
+     0.6666666666666666,
+     1.0,
+     0.0
+    ],
+    "gr_c4": [
+     1.0,
+     1.0,
+     0.0
+    ]
+   }
+  }
+ }
+}
